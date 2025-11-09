@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Product Catalog</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🛒 Product Catalog</h1>
+      <div class="controls">
+        <input id="searchInput" placeholder="Search products..." />
+        <button id="newBtn">Add Product</button>
+      </div>
+    </header>
+
+    <main>
+      <div id="productsGrid" class="grid"></div>
+    </main>
+  </div>
+
+  <!-- Modal (hidden by default) -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <h2 id="modalTitle">Add Product</h2>
+      <form id="productForm">
+        <input type="hidden" id="productId"/>
+        <label>Name</label><input id="name" required/>
+        <label>Description</label><textarea id="description"></textarea>
+        <label>Price (number)</label><input id="price" type="number" step="0.01" required/>
+        <label>Image URL</label><input id="image" placeholder="optional"/>
+        <label>Category</label><input id="category" placeholder="General"/>
+        <div class="form-actions">
+          <button type="submit">Save</button>
+          <button type="button" id="cancelBtn">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

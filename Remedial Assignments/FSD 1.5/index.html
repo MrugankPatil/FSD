@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Survey</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .survey-title { color: #0d6efd; }
+  </style>
+</head>
+<body>
+  <header class="bg-dark text-white text-center py-3">
+    <h1 id="survey-header">User Experience Survey</h1>
+  </header>
+
+  <div class="container mt-4">
+    <p class="survey-title text-center">We value your feedback! Please take a moment to fill out this short survey.</p>
+    <form>
+      <div class="mb-3">
+        <label for="name" class="form-label">Name:</label>
+        <input type="text" id="name" class="form-control" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="email" class="form-label">Email:</label>
+        <input type="email" id="email" class="form-control" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">How satisfied are you with our website?</label><br>
+        <input type="radio" name="satisfaction" value="very" required> Very Satisfied<br>
+        <input type="radio" name="satisfaction" value="somewhat"> Somewhat Satisfied<br>
+        <input type="radio" name="satisfaction" value="not"> Not Satisfied
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Which features do you like? (Select all that apply)</label><br>
+        <input type="checkbox"> Easy Navigation<br>
+        <input type="checkbox"> Design<br>
+        <input type="checkbox"> Speed<br>
+      </div>
+
+      <button type="submit" class="btn btn-success w-100">Submit</button>
+    </form>
+  </div>
+
+  <footer class="text-center bg-dark text-white py-3 mt-4">
+    <p>&copy; 2025 User Survey</p>
+  </footer>
+</body>
+</html>

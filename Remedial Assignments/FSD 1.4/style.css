@@ -1,0 +1,17 @@
+body {
+    background-color: #f8f9fa;
+  }
+  
+  #blog-title {
+    text-transform: uppercase;
+  }
+  
+  .post-title {
+    color: #007bff;
+    font-weight: bold;
+  }
+  
+  #author-name {
+    color: #198754;
+  }
+  

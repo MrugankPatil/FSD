@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog Post Management</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>📝 Blog Post Management</h1>
+
+    <section class="form-section">
+      <h2>Create / Edit Post</h2>
+      <form id="postForm">
+        <input type="hidden" id="postId" />
+        <label>Title</label>
+        <input id="title" required />
+        <label>Author</label>
+        <input id="author" placeholder="Optional" />
+        <label>Content</label>
+        <textarea id="content" rows="6" required></textarea>
+
+        <div class="form-actions">
+          <button type="submit" id="saveBtn">Save</button>
+          <button type="button" id="resetBtn">Reset</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="list-section">
+      <h2>All Posts</h2>
+      <div id="postsContainer"></div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

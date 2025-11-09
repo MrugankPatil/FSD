@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Profile Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>👤 User Profile Dashboard</h1>
+      <div class="controls">
+        <input type="text" id="searchInput" placeholder="Search by name or email..." />
+        <button id="newUserBtn">Add User</button>
+      </div>
+    </header>
+
+    <main>
+      <div id="usersGrid" class="grid"></div>
+    </main>
+  </div>
+
+  <!-- Modal for adding/editing user -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <h2 id="modalTitle">Add User</h2>
+      <form id="userForm">
+        <input type="hidden" id="userId" />
+        <label>Name</label>
+        <input id="name" required />
+        <label>Email</label>
+        <input id="email" type="email" required />
+        <label>Password</label>
+        <input id="password" type="password" required />
+        <label>Bio</label>
+        <textarea id="bio"></textarea>
+        <label>Contact</label>
+        <input id="contact" />
+
+        <div class="form-actions">
+          <button type="submit">Save</button>
+          <button type="button" id="cancelBtn">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

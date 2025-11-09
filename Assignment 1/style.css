@@ -1,0 +1,31 @@
+/* Tag selector */
+body {
+    background-color: #f8f9fa;
+    font-family: Arial, sans-serif;
+  }
+  
+  /* ID selector */
+  #title {
+    color: #007bff;
+    font-weight: bold;
+  }
+  
+  /* Class selector */
+  .form-label {
+    font-weight: 600;
+    color: #333;
+  }
+  
+  /* Button hover effect */
+  #submitBtn:hover {
+    background-color: #0056b3;
+    transition: 0.3s;
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 576px) {
+    #registrationForm {
+      padding: 2rem 1rem;
+    }
+  }
+  

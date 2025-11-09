@@ -1,0 +1,22 @@
+body {
+    background: linear-gradient(to right, #a1c4fd, #c2e9fb);
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  .container {
+    background: #fff;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+  }
+  
+  img {
+    transition: all 0.4s ease-in-out;
+  }
+  
+  .new-text {
+    color: #ff5733;
+    font-weight: bold;
+    margin-top: 10px;
+  }
+  

@@ -1,0 +1,17 @@
+body {
+    background-color: #f1f1f1;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  #survey-header {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  
+  form {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 8px rgba(0,0,0,0.1);
+  }
+  

@@ -1,0 +1,102 @@
+body {
+  background: linear-gradient(to right, #ffecd2, #fcb69f);
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.app {
+  text-align: center;
+  padding: 30px;
+}
+
+.title {
+  color: #e94e77;
+  margin-bottom: 25px;
+}
+
+/* Carousel Styles */
+.carousel {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+  padding: 15px;
+}
+
+.carousel-container {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.carousel-image {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  transition: opacity 0.6s ease;
+}
+
+/* Buttons */
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.btn {
+  background-color: #e94e77;
+  border: none;
+  color: white;
+  font-size: 16px;
+  padding: 8px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: #d43f68;
+}
+
+.counter {
+  font-weight: 600;
+  color: #333;
+}
+
+/* Dots Navigation */
+.dots {
+  margin-top: 15px;
+}
+
+.dot {
+  height: 12px;
+  width: 12px;
+  margin: 0 4px;
+  background-color: #ccc;
+  border-radius: 50%;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.dot.active {
+  background-color: #e94e77;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .carousel {
+    width: 95%;
+  }
+
+  .btn {
+    font-size: 14px;
+    padding: 6px 10px;
+  }
+
+  .counter {
+    font-size: 14px;
+  }
+}

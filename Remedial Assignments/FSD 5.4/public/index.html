@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Sharing Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🍳 Recipe Sharing Platform</h1>
+
+    <form id="recipeForm">
+      <input type="text" id="title" placeholder="Recipe Title" required>
+      <textarea id="ingredients" placeholder="Ingredients (comma separated)" required></textarea>
+      <textarea id="instructions" placeholder="Instructions" required></textarea>
+      <button type="submit">Add Recipe</button>
+    </form>
+
+    <h2>All Recipes</h2>
+    <div id="recipeList"></div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
